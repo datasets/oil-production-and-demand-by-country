@@ -296,8 +296,8 @@
             "type": "text",
             "staticData": [
               {
-                "date": "2002-01-01",
-                "v": 7500,
+                "date": "2008-10-01",
+                "v": 8000,
                 "label": "Saudi Arabia"
               }
             ],
@@ -305,9 +305,9 @@
             "y": "v",
             "text": "label",
             "stroke": "#8b929d",
-            "dx": 4,
-            "dy": -16,
-            "textAnchor": "start"
+            "dx": 0,
+            "dy": 16,
+            "textAnchor": "middle"
           },
           {
             "type": "text",
@@ -451,7 +451,7 @@
             "text": "label",
             "stroke": "#111827",
             "dx": 0,
-            "dy": -12,
+            "dy": 30,
             "textAnchor": "end"
           }
         ]
