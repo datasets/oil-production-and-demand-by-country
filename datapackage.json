@@ -1,0 +1,612 @@
+{
+  "name": "oil-production-and-demand-by-country",
+  "title": "Oil Production and Demand by Country",
+  "description": "Monthly crude oil production, refinery intake, oil demand and stocks for about 110 countries. The US now produces 14 million barrels a day, more than Saudi Arabia or Russia ever did in the data.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "oil production by country",
+    "crude oil production by country monthly",
+    "oil demand by country",
+    "oil consumption by country",
+    "oil refinery intake by country",
+    "crude oil stocks by country",
+    "oil product stocks by country",
+    "top oil producers in the world",
+    "US crude oil production record",
+    "Saudi Arabia crude oil production monthly",
+    "world oil demand monthly",
+    "JODI oil world database",
+    "barrels per day by country"
+  ],
+  "licenses": [
+    {
+      "name": "JODI Terms of Use",
+      "title": "JODI website terms of use. The oil database is stated to be \"freely available\" and JODI asks that users acknowledge it as the source; the terms reserve the intellectual property in the website and its material.",
+      "path": "https://www.jodidata.org/terms-of-use.aspx"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Joint Organisations Data Initiative (JODI), JODI-Oil World Database: annual CSV downloads",
+      "path": "https://www.jodidata.org/oil/database/data-downloads.aspx"
+    },
+    {
+      "title": "JODI-Oil World Database overview and user guide",
+      "path": "https://www.jodidata.org/oil/support/user-guide.aspx"
+    },
+    {
+      "title": "JODI Website Terms of Use",
+      "path": "https://www.jodidata.org/terms-of-use.aspx"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/oil-by-country-monthly.csv",
+      "name": "by-country-and-month",
+      "title": "Crude oil production, refinery intake, oil products demand and stocks by country and month",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "JODI's country code, which is the ISO 3166-1 alpha-2 code."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory name."
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "First day of the month the values are for (a monthly value, e.g. 2026-08-01 is August 2026)."
+          },
+          {
+            "name": "crude_production_kbd",
+            "type": "number",
+            "description": "Crude oil production, thousand barrels a day (JODI product CRUDEOIL, flow INDPROD, unit KBD). Crude oil as JODI defines it, separate from natural gas liquids (NGL) and other sources. Blank where the country did not report it.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "refinery_intake_kbd",
+            "type": "number",
+            "description": "Crude oil refinery intake (refinery observed intake of crude oil), thousand barrels a day (CRUDEOIL, REFINOBS, KBD). Blank where not reported.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "products_demand_kbd",
+            "type": "number",
+            "description": "Total oil products demand, thousand barrels a day (TOTPRODS, TOTDEMO, KBD): what a country's economy takes of petroleum products, as JODI defines demand (deliveries to the market, not always measured the same way across countries). Blank where not reported.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "crude_stocks_kb",
+            "type": "number",
+            "description": "Crude oil closing stocks, thousand barrels, at the end of the month (CRUDEOIL, CLOSTLV, KBBL). A level in barrels, not barrels a day. Blank where not reported.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "product_stocks_kb",
+            "type": "number",
+            "description": "Total oil products closing stocks, thousand barrels, at the end of the month (TOTPRODS, CLOSTLV, KBBL). Blank where not reported.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/demand-panel-monthly.csv",
+      "name": "demand-panel",
+      "title": "Oil products demand in the 40 countries that report every month",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "First day of the month."
+          },
+          {
+            "name": "demand_kbd",
+            "type": "number",
+            "description": "Total oil products demand summed over the 40 panel countries, thousand barrels a day. Countries that report in every month since January 2002 (listed in scripts/build.mjs), so the total is comparable over time; it is not a world total.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "countries",
+            "type": "integer",
+            "description": "Countries summed (always 40; months where any panel country has not yet reported are left out).",
+            "constraints": {
+              "minimum": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/countries.csv",
+      "name": "countries",
+      "title": "Countries in the JODI oil database and the months they report",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": "country_code",
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "JODI's country code (ISO 3166-1 alpha-2)."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory name."
+          },
+          {
+            "name": "first_month",
+            "type": "date",
+            "description": "First month with any value in the main table."
+          },
+          {
+            "name": "last_month",
+            "type": "date",
+            "description": "Last month with any value in the main table."
+          },
+          {
+            "name": "crude_production_first",
+            "type": "date",
+            "description": "First month with a crude production value. Blank if the country never reports it."
+          },
+          {
+            "name": "crude_production_last",
+            "type": "date",
+            "description": "Last month with a crude production value (Russia ends in March 2023, Iraq in March 2024). Blank if never reported."
+          },
+          {
+            "name": "demand_first",
+            "type": "date",
+            "description": "First month with an oil products demand value. Blank if never reported."
+          },
+          {
+            "name": "demand_last",
+            "type": "date",
+            "description": "Last month with an oil products demand value. Blank if never reported."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "crude-production-us-saudi-russia",
+      "title": "Crude oil production: United States, Saudi Arabia and Russia",
+      "description": "Monthly crude oil output in thousand barrels a day. The US went from 4.0 million in September 2008 to 14.0 million in August 2026, above Russia since March 2018 and above Saudi Arabia since May 2020. Saudi output fell from 10.9 million in February 2026 to 7.0 million in March. Russia stops reporting after March 2023.",
+      "resourceName": "by-country-and-month",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 56,
+        "dateFields": [
+          "date"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            15000
+          ],
+          "tickFormat": ",d",
+          "label": "Thousand barrels a day"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "date",
+            "y": "crude_production_kbd",
+            "stroke": "#8b929d",
+            "sort": "date",
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "SA"
+              },
+              {
+                "field": "crude_production_kbd",
+                "notNull": true
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "crude_production_kbd",
+            "stroke": "#8b929d",
+            "sort": "date",
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "RU"
+              },
+              {
+                "field": "crude_production_kbd",
+                "notNull": true
+              }
+            ],
+            "strokeDasharray": "4 3",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "crude_production_kbd",
+            "stroke": "#111827",
+            "sort": "date",
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "US"
+              },
+              {
+                "field": "crude_production_kbd",
+                "notNull": true
+              }
+            ],
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2002-01-01",
+                "v": 7500,
+                "label": "Saudi Arabia"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#8b929d",
+            "dx": 4,
+            "dy": -16,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2010-06-01",
+                "v": 10300,
+                "label": "Russia (ends Mar 2023)"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#8b929d",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2026-08-01",
+                "v": 13965,
+                "label": "United States: 14.0 million"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#111827",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2026-03-01",
+                "v": 6967,
+                "label": "Saudi Mar 2026: 7.0 million"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#8b929d",
+            "dx": 0,
+            "dy": 16,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demand-reporting-panel",
+      "title": "Oil demand in the 40 countries that report every month",
+      "description": "Total oil products demand, thousand barrels a day, summed over 40 countries (mostly rich, with Saudi Arabia, Mexico and Thailand; no China, India or Russia) that report in every month since 2002. It peaked at 55.4 million in December 2005, fell to 38.9 million in April 2020, and was 50.1 million in August 2026.",
+      "resourceName": "demand-panel",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "dateFields": [
+          "date"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            30000,
+            60000
+          ],
+          "tickFormat": ",d",
+          "label": "Thousand barrels a day"
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "date",
+            "y": "demand_kbd",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "demand_kbd",
+            "stroke": "#111827",
+            "sort": "date"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2005-12-01",
+                "v": 55365,
+                "label": "Dec 2005: 55.4 million"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#111827",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2020-04-01",
+                "v": 38851,
+                "label": "Apr 2020: 38.9 million"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#111827",
+            "dx": 0,
+            "dy": 16,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2026-08-01",
+                "v": 50138,
+                "label": "Aug 2026: 50.1 million"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#111827",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demand-us-china-india",
+      "title": "Oil demand: United States, China and India",
+      "description": "Monthly demand for oil products in thousand barrels a day. China went from 4.6 million in January 2004 to 18.1 million in December 2025, close to the US at 21.0 million; India reached 5.8 million. China then fell to 11.7 million in June 2026. India's data ends in March 2026.",
+      "resourceName": "by-country-and-month",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 56,
+        "dateFields": [
+          "date"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            24000
+          ],
+          "tickFormat": ",d",
+          "label": "Thousand barrels a day"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "date",
+            "y": "products_demand_kbd",
+            "stroke": "#8b929d",
+            "sort": "date",
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "CN"
+              },
+              {
+                "field": "products_demand_kbd",
+                "notNull": true
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "products_demand_kbd",
+            "stroke": "#8b929d",
+            "sort": "date",
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "IN"
+              },
+              {
+                "field": "products_demand_kbd",
+                "notNull": true
+              }
+            ],
+            "strokeDasharray": "4 3",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "products_demand_kbd",
+            "stroke": "#111827",
+            "sort": "date",
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "US"
+              },
+              {
+                "field": "products_demand_kbd",
+                "notNull": true
+              }
+            ],
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2025-12-01",
+                "v": 20985,
+                "label": "United States: 21.0 million"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#111827",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2025-12-01",
+                "v": 18127,
+                "label": "China: 18.1 million (Dec 2025)"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#8b929d",
+            "dx": -6,
+            "dy": -12,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2026-06-01",
+                "v": 11718,
+                "label": "China Jun 2026: 11.7 million"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#8b929d",
+            "dx": 0,
+            "dy": 16,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2024-06-01",
+                "v": 5500,
+                "label": "India (ends Mar 2026)"
+              }
+            ],
+            "x": "date",
+            "y": "v",
+            "text": "label",
+            "stroke": "#8b929d",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

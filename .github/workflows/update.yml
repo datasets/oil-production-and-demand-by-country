@@ -1,0 +1,44 @@
+# Re-downloads the JODI-Oil World Database annual CSVs (jodidata.org) and rebuilds data/*.csv.
+# JODI updates around the 20th of each month, so this runs on the 25th (UTC). When the data changed it passes the
+# data gate (datasets/datapressr) and is committed to main; an issue flags the quoted figures for an agent.
+# The fetch fails loudly on any HTTP error or missing year, and the build fails, and nothing is pushed, if the shape of the source changes.
+name: update
+on:
+  schedule:
+    - cron: "23 6 25 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch JODI data
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+      - name: Commit to main when the data changed; flag the quoted figures for an agent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Data unchanged; nothing to do"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Rebuild from new JODI data"
+          git push origin HEAD:main
+          git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
+          gh issue create --title "oil-production-and-demand-by-country data refreshed on $(date -u +%F): update the quoted figures" --body "The refresh found changed JODI data; the data gate passed and the data is on main. For an agent (no human review needed): run node scripts/recompute.mjs and update README.md (lede, What stands out, caveats, the month range and country counts), the datapackage.json description, and the view descriptions, label annotations and axis domains. Diff: $(cat /tmp/stat.txt)"

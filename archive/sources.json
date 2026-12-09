@@ -1,0 +1,437 @@
+[
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2002.csv",
+    "file": "primary-2002.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11469196,
+    "sha256": "2446b2e037ef8f346d4c64173b6b428cc37b19bc97a9b5473b4a243ab481aeef",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2003.csv",
+    "file": "primary-2003.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11477501,
+    "sha256": "571e55d0e85cb6c64ba8443c6a323c1e4ec56922870649e4415c4aaace3c33f7",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2004.csv",
+    "file": "primary-2004.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11482379,
+    "sha256": "2ff526b6f6e2f787a728acfcfcbde8c4c7dddec6e24472dbf327fbd35260c43c",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2005.csv",
+    "file": "primary-2005.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11481524,
+    "sha256": "2f96d2e3ba28c651440e4271b1480832e17a6ef619b5214a1d4bb446a30a5a1e",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2006.csv",
+    "file": "primary-2006.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11481952,
+    "sha256": "2842cf400968f7afa0d4f9489a40455bb36ff7b41c2d52c835b528b5623f635a",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2007.csv",
+    "file": "primary-2007.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11486636,
+    "sha256": "0e20c4fdb76392cb98f02d2fbd2ed54d65a90657bdf35b0659c7d0de4d32dfb6",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2008.csv",
+    "file": "primary-2008.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11488010,
+    "sha256": "c6241e59fde359e2393337aea77138d1a450a433741fbb250afcd463e6f2d7d0",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2009.csv",
+    "file": "primary-2009.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11781967,
+    "sha256": "4ae8bfbb1c347f74cbc4f3e1b887aee7139279ff9ba748eb1d61fbdce32e75f3",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2010.csv",
+    "file": "primary-2010.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11785174,
+    "sha256": "f09983525ec95ec3662b5d4f0962add76b76cab2b66d9bb5edfb535c24a1ed18",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2011.csv",
+    "file": "primary-2011.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11790353,
+    "sha256": "96fc9977215392ebb91a460bed880e35ed5e235652b6a96f9988db5991510c10",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2012.csv",
+    "file": "primary-2012.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11801512,
+    "sha256": "bfe7e984a6e450d1607302c1dfd1e9047d3106fe400a760e953daa5a3ae6b538",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2013.csv",
+    "file": "primary-2013.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11822409,
+    "sha256": "ddc05a9c8bd100e4f6c687f1a34e71b2007737e3f1c156a2b4f236193d4464aa",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2014.csv",
+    "file": "primary-2014.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11854032,
+    "sha256": "7a169e850af63a816b549a676bb0f7feb940d95a5fb3cf2cbaf8cd0213f53652",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2015.csv",
+    "file": "primary-2015.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11856506,
+    "sha256": "08d761f322d81a10c431321515683ebb9bdd4254dd6273c2c8218cb65e6cab4f",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2016.csv",
+    "file": "primary-2016.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11778582,
+    "sha256": "e2689657ff553737c3a58bf6806595e10fbecdb17536a25069fd14ee446ce973",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2017.csv",
+    "file": "primary-2017.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11659316,
+    "sha256": "e1ec1e41bce3b3ca8b7fa8f3cefbf03828e10d1900c1d5eae7542a786e13209d",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2018.csv",
+    "file": "primary-2018.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11656143,
+    "sha256": "eb9bdb984c4264aa58bc4ec69fa8f1b2b2c1a412f90d52511bb0d76542e895fe",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2019.csv",
+    "file": "primary-2019.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11641900,
+    "sha256": "1013d3351fc73d9df268451e7c3698bb6fc856637880e567c3973704247b1a23",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2020.csv",
+    "file": "primary-2020.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11656353,
+    "sha256": "fa12a096d21bde2e89da503b77e41ab8f7e7a56a2f00b586331994c5438562ff",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2021.csv",
+    "file": "primary-2021.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11649796,
+    "sha256": "5af388bfe0e5f0c443651875c4e6186482cdcbda487172b2898c303d21f36248",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2022.csv",
+    "file": "primary-2022.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11649999,
+    "sha256": "e0263b8a33248b154d6d3362de10a6bd7fe2a1f633e62359651c1ac474b86e68",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2023.csv",
+    "file": "primary-2023.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11637677,
+    "sha256": "34f170c90f39ec05850a8beee7aa196b83231fa5360662d02737deec0e75d26e",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2024.csv",
+    "file": "primary-2024.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11603543,
+    "sha256": "99ffe47ceee11220b16a98c2a66987881b760f1d88f1fe9caa8e62bb9282b6ff",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv",
+    "file": "primary-2025.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 11581613,
+    "sha256": "b3dafb7d17f7333ca801f40a7d4b5b78ddd43be6f0c46133d039e2200b4d5555",
+    "rowsKept": 4248
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv",
+    "file": "primary-2026.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 8485626,
+    "sha256": "6dd8db502042bbb7a0ccaf33f20803c72d3615439c043c446e8dbf4090faa92f",
+    "rowsKept": 3117
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2002.csv",
+    "file": "secondary-2002.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 25997918,
+    "sha256": "0fb1d2ab722fbf05291a0a05c7d61397ba0a042e28d822d21f42c2080cab34fa",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2003.csv",
+    "file": "secondary-2003.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26050143,
+    "sha256": "cc9aa2a45c244e79c0225a9e61c15733aaeb0691987bae9fd1a805d6d9c70a05",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2004.csv",
+    "file": "secondary-2004.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26087489,
+    "sha256": "3cd1492977f9a33c596c0e37f7d5a5ea76a5f08e26c22904dc93c39f7611a8ff",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2005.csv",
+    "file": "secondary-2005.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26096386,
+    "sha256": "00d9c15f886c75313627765a7f7b4df25cc8cb73b7c2610014dcaec7fbeb942b",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2006.csv",
+    "file": "secondary-2006.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26096693,
+    "sha256": "2d34f42ed799854c5fb2154a2d7016f26da957f0f23b3f4a53d1a16261b2989b",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2007.csv",
+    "file": "secondary-2007.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26122072,
+    "sha256": "c665365ccb0d7241ce41574be9635f31ab8aa208d995bcaf203f11ec7f1daf4d",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2008.csv",
+    "file": "secondary-2008.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26125276,
+    "sha256": "f7853e8bc6fddc99a2328a1fa3e6dd162a2dd5d6c255ee12f59c50a78ab57e5e",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2009.csv",
+    "file": "secondary-2009.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26948655,
+    "sha256": "2438d91fcb334402058b39c3d9468e849e37795179ec008e6e3785535522ce14",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2010.csv",
+    "file": "secondary-2010.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26955368,
+    "sha256": "3825087a5e49a9e42acd2ca050492e20ca07e3cca166843c17baa5c9039eae37",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2011.csv",
+    "file": "secondary-2011.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26967909,
+    "sha256": "fdec1ddf7b7ea071b16ac1b1427b1bedb576bbdcd0aa9990c927f7241ea1412b",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2012.csv",
+    "file": "secondary-2012.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26998777,
+    "sha256": "e61d72f18ad1c4e8e43ac42a3b0af9f6f6491ddc3918830ccf56f15dad337c3f",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2013.csv",
+    "file": "secondary-2013.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 27017111,
+    "sha256": "d301ed1a40df08a3e234c2a638b3f49013866f234f3b87462418da5ed8005447",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2014.csv",
+    "file": "secondary-2014.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 27055222,
+    "sha256": "e24eb6f0f3ad0dae9ae6a58ca3b90aaae920948ad3106aed6587cc891e812e6b",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2015.csv",
+    "file": "secondary-2015.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 27067888,
+    "sha256": "c712a49276fbc2a8b23d287a765c81454ab5fc53233bfaea0d8a71ca803e49c4",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2016.csv",
+    "file": "secondary-2016.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26932529,
+    "sha256": "057ae19f7c57005fe08eacfacea7684bc2fee210b4b5ae82e9ee63450e1f8628",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2017.csv",
+    "file": "secondary-2017.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26704904,
+    "sha256": "949d7092b88b0c73b3a904490974e9e9c17c79d83dc20fa47fab16943af97237",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2018.csv",
+    "file": "secondary-2018.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26681503,
+    "sha256": "459ef2062cb058d904a6bf002f04abc1700319478e2a7e9542909f06801bb806",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2019.csv",
+    "file": "secondary-2019.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26634398,
+    "sha256": "61b6e497ebb0f787acf1ad24a209e5eaa8d8d28a5acbc8ca9a28849ca454efbd",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2020.csv",
+    "file": "secondary-2020.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26641965,
+    "sha256": "a924bf08f16f31005e88a58deaa6ac4e713f5d88d94fe7ed615f437da9207fdd",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2021.csv",
+    "file": "secondary-2021.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26593925,
+    "sha256": "aebdb99e88841fe6b72354690a291f51daf1ab0b3e53c907d14fb75d1a498b9a",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2022.csv",
+    "file": "secondary-2022.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26573808,
+    "sha256": "c4d588151e533fa8c20d476c81ea7d0e18cec5ea062d86cb57a4dcf94d6cdfb2",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2023.csv",
+    "file": "secondary-2023.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26556073,
+    "sha256": "58a394d7a1a9276bef36533f6f1e43e642c749cb583afb9d1e226ecf27770cf8",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2024.csv",
+    "file": "secondary-2024.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26450440,
+    "sha256": "a6f6d90bb498b27d8b72ddcc79e482e18504084150d9cca719c0d0ccb435d280",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2025.csv",
+    "file": "secondary-2025.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 26423335,
+    "sha256": "4069a63a72da83589fb37f165b7e86fa2e2231d005375905eb3da83dbfef7bc0",
+    "rowsKept": 2832
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/secondaryyear2026.csv",
+    "file": "secondary-2026.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
+    "retrieved": "2026-12-09",
+    "bytes": 19328103,
+    "sha256": "95ae3db3b2f57f89b0d6fb249f4812aaef1d5a723449080c8d0025f62ce5709b",
+    "rowsKept": 2078
+  },
+  {
+    "url": "https://www.jodidata.org/terms-of-use.aspx",
+    "file": "jodi-website-terms-of-use.html",
+    "retrieved": "2026-12-09",
+    "bytes": 33837,
+    "sha256": "cb3137682edaf37e47c2dcb162cd18d65fd5d71ab0d5d9c7c7968d77b1eaa02c"
+  },
+  {
+    "url": "https://www.jodidata.org/oil/database/data-downloads.aspx",
+    "file": "jodi-oil-data-downloads.html",
+    "retrieved": "2026-12-09",
+    "bytes": 31972,
+    "sha256": "22f9652198d5c01f1bb0e0771587e05945805b3ae5bd860070d44d53560ebc3b"
+  },
+  {
+    "url": "https://www.jodidata.org/oil/support/user-guide.aspx",
+    "file": "jodi-oil-user-guide.html",
+    "retrieved": "2026-12-09",
+    "bytes": 25967,
+    "sha256": "484ffb00b6564f66606ec4f48a198a72327e335c6ce5cf452143c4d682c0ab8a"
+  },
+  {
+    "url": "https://www.jodidata.org/oil/database/overview.aspx",
+    "file": "jodi-oil-database-overview.html",
+    "retrieved": "2026-12-09",
+    "bytes": 25722,
+    "sha256": "cd1ccdf292eda934ea22b29b92105213d81fd8f127c63ba834607ec49dedcc2b"
+  },
+  {
+    "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/jodi-oil-country-note.xlsx",
+    "file": "jodi-oil-country-note.xlsx",
+    "retrieved": "2026-12-09",
+    "bytes": 54791,
+    "sha256": "cbf9bfcc5cf2f4bf1fd6be713933e01fedaee1ff1e1f7603476b75eeee497af4"
+  }
+]
