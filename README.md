@@ -3,7 +3,7 @@ The United States now produces about 14 million barrels of crude oil a day, more
 ## What stands out
 
 - **US crude output has more than tripled since 2008.** It was 4.0 million barrels a day in September 2008 and has risen to 14.0 million in August 2026, a record in this data. It has been above Russia since March 2018 and above Saudi Arabia since May 2020. Saudi Arabia's highest month was 12.0 million (April 2020) and Russia's 10.8 million (August 2019).
-- **Saudi crude output fell by a third in one month.** It was 10.9 million barrels a day in February 2026 and 7.0 million in March, and stayed between 6 and 8 million through August (10.1 million in December 2025; 8.4 million in September, an early figure).
+- **Saudi crude output fell by a third in one month.** It was 10.9 million barrels a day in February 2026 and 7.0 million in March, and stayed between about 6.2 and 8.1 million through August (10.1 million in December 2025; 8.4 million in September, an early figure).
 - **The five biggest crude producers among the countries that report, in 2025:** United States 13.6 million barrels a day, Saudi Arabia 9.5 million, China 4.3 million, Canada 4.2 million and Brazil 3.8 million. Russia, Iraq, Iran and the UAE are missing because they stopped reporting (see Caveats).
 - **China's oil demand has more than tripled.** It averaged 4.8 million barrels a day in 2004 and 16.6 million in 2025 (18.1 million in December 2025), against 20.7 million for the United States and 5.5 million for India. China's reported demand then fell to 11.7 million in June 2026.
 - **Demand in the 40 steady reporters fell by a quarter in the first Covid spring.** The panel peaked at 55.4 million barrels a day in December 2005, was 52.3 million in December 2019, fell to 38.9 million in April 2020, and was 50.1 million in August 2026.
@@ -19,10 +19,10 @@ The five series are JODI's "Crude oil" production, "Crude oil" refinery observed
 
 ## Caveats
 
-- **Reporting is patchy and has shrunk.** About 94 countries reported oil demand in a typical month of 2015; by 2025 about 62 do. Russia stops after March 2023, Iraq after March 2024, and Iran, the UAE and Qatar after 2018, so these data cannot rank the world's producers today, and there is no world total here. The latest month (September 2026) has only 40 countries because late reporters have not filed yet; earlier months fill in as they do.
+- **Reporting is patchy and has shrunk.** About 94 countries reported oil demand in a typical month of 2015; by 2025 about 62 do. Russia stops after March 2023, Iraq after March 2024, and Iran, the UAE and Qatar after 2018, so these data cannot rank the world's producers today, and there is no world total here. The latest month (September 2026) has demand for only 40 countries because late reporters have not filed yet; earlier months fill in as they do.
 - **A few months look wrong in the source.** Five negative stock values (Belize, Malta, Nicaragua) are blank here. JODI marks missing values with `-` (56,610 in these series) and those are blank too, not zero.
 - **Demand is what JODI's reporters call demand,** often computed as deliveries or "apparent demand", and not measured the same way in every country. Treat it as indicative, especially for China and for small countries.
-- **Crude oil is crude oil only.** JODI separates natural gas liquids and "other sources" from crude; the US figure of 14 million excludes the natural gas liquids and other sources that JODI adds to reach its "total crude" series (about 20 million for the US in June 2024), so it will not match "total liquids" figures from other sources.
+- **Crude oil is crude oil only.** JODI separates natural gas liquids and "other sources" from crude; the US figure of 14 million excludes the natural gas liquids and other sources that JODI adds to reach its "total crude" series, so it will not match "total liquids" figures from other sources.
 - **Revisions.** Countries revise past months, and JODI re-publishes all years each month; a refresh may change old values.
 - **Units.** Flows are thousand barrels a day; stocks are thousand barrels. To get monthly barrels, multiply a flow by the days in the month.
 
