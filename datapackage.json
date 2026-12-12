@@ -1,7 +1,7 @@
 {
   "name": "oil-production-and-demand-by-country",
-  "title": "Oil Production and Demand by Country",
-  "description": "Monthly crude oil production, refinery intake, oil demand and stocks for about 110 countries. The US now produces 14 million barrels a day, more than Saudi Arabia or Russia ever did in the data.",
+  "title": "Oil production and demand by country",
+  "description": "The US now pumps about 14 million barrels of crude oil a day, three and a half times its 2008 low and more than Saudi Arabia or Russia has ever reported. Monthly crude oil production, refinery intake, oil demand and stocks for about 110 countries since 2002, from the Joint Organisations Data Initiative (JODI).",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -214,8 +214,8 @@
   "views": [
     {
       "name": "crude-production-us-saudi-russia",
-      "title": "Crude oil production: United States, Saudi Arabia and Russia",
-      "description": "Monthly crude oil output in thousand barrels a day. The US went from 4.0 million in September 2008 to 14.0 million in August 2026, above Russia since March 2018 and above Saudi Arabia since May 2020. Saudi output fell from 10.9 million in February 2026 to 7.0 million in March. Russia stops reporting after March 2023.",
+      "title": "The US now pumps 14 million barrels of oil a day, more than Saudi Arabia or Russia ever has",
+      "description": "Monthly crude oil output, thousand barrels a day. The US overtook Russia in 2018 and Saudi Arabia in 2020. Russia stops reporting after March 2023.",
       "resourceName": "by-country-and-month",
       "specType": "plot",
       "spec": {
@@ -332,7 +332,7 @@
               {
                 "date": "2026-08-01",
                 "v": 13965,
-                "label": "United States: 14.0 million"
+                "label": "United States: 14 million"
               }
             ],
             "x": "date",
@@ -349,7 +349,7 @@
               {
                 "date": "2026-03-01",
                 "v": 6967,
-                "label": "Saudi Mar 2026: 7.0 million"
+                "label": "Saudi Mar 2026: 7 million"
               }
             ],
             "x": "date",
@@ -365,8 +365,8 @@
     },
     {
       "name": "demand-reporting-panel",
-      "title": "Oil demand in the 40 countries that report every month",
-      "description": "Total oil products demand, thousand barrels a day, summed over 40 countries (mostly rich, with Saudi Arabia, Mexico and Thailand; no China, India or Russia) that report in every month since 2002. It peaked at 55.4 million in December 2005, fell to 38.9 million in April 2020, and was 50.1 million in August 2026.",
+      "title": "Oil demand in 40 mostly rich countries is still below its 2005 peak",
+      "description": "Total demand for oil products, thousand barrels a day, in the 40 countries that have reported every month since 2002: mostly rich countries plus Saudi Arabia, Mexico and Thailand, but not China, India or Russia.",
       "resourceName": "demand-panel",
       "specType": "plot",
       "spec": {
@@ -409,7 +409,7 @@
               {
                 "date": "2005-12-01",
                 "v": 55365,
-                "label": "Dec 2005: 55.4 million"
+                "label": "Dec 2005: 55 million"
               }
             ],
             "x": "date",
@@ -426,7 +426,7 @@
               {
                 "date": "2020-04-01",
                 "v": 38851,
-                "label": "Apr 2020: 38.9 million"
+                "label": "Apr 2020: 39 million"
               }
             ],
             "x": "date",
@@ -443,7 +443,7 @@
               {
                 "date": "2026-08-01",
                 "v": 50138,
-                "label": "Aug 2026: 50.1 million"
+                "label": "Aug 2026: 50 million"
               }
             ],
             "x": "date",
@@ -459,8 +459,8 @@
     },
     {
       "name": "demand-us-china-india",
-      "title": "Oil demand: United States, China and India",
-      "description": "Monthly demand for oil products in thousand barrels a day. China went from 4.6 million in January 2004 to 18.1 million in December 2025, close to the US at 21.0 million; India reached 5.8 million. China then fell to 11.7 million in June 2026. India's data ends in March 2026.",
+      "title": "China's oil demand nearly quadrupled in two decades, almost to US levels",
+      "description": "Monthly demand for oil products, thousand barrels a day. China's reported demand fell sharply in 2026; India's data ends in March 2026.",
       "resourceName": "by-country-and-month",
       "specType": "plot",
       "spec": {
@@ -543,7 +543,7 @@
               {
                 "date": "2025-12-01",
                 "v": 20985,
-                "label": "United States: 21.0 million"
+                "label": "United States: 21 million"
               }
             ],
             "x": "date",
@@ -560,7 +560,7 @@
               {
                 "date": "2025-12-01",
                 "v": 18127,
-                "label": "China: 18.1 million (Dec 2025)"
+                "label": "China: 18 million (Dec 2025)"
               }
             ],
             "x": "date",
@@ -577,7 +577,7 @@
               {
                 "date": "2026-06-01",
                 "v": 11718,
-                "label": "China Jun 2026: 11.7 million"
+                "label": "China Jun 2026: 12 million"
               }
             ],
             "x": "date",
