@@ -214,7 +214,7 @@
   "views": [
     {
       "name": "crude-production-us-saudi-russia",
-      "title": "The US now pumps 14 million barrels of oil a day, more than Saudi Arabia or Russia ever has",
+      "title": "The US now pumps 14 million barrels of oil a day, more than Saudi Arabia or Russia in any month since 2002",
       "description": "Monthly crude oil output, thousand barrels a day. The US overtook Saudi Arabia at the end of 2017 and Russia in 2018. Russia stops reporting after March 2023.",
       "resourceName": "by-country-and-month",
       "specType": "plot",
