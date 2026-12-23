@@ -186,18 +186,18 @@
   {
     "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/2025.csv",
     "file": "primary-2025.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
-    "retrieved": "2026-12-09",
-    "bytes": 11581613,
-    "sha256": "b3dafb7d17f7333ca801f40a7d4b5b78ddd43be6f0c46133d039e2200b4d5555",
+    "retrieved": "2026-12-23",
+    "bytes": 11581601,
+    "sha256": "a7d835484e4a45245a0c6071a0e4fc7643440e584bdd8314f8e750cfaef56b57",
     "rowsKept": 4248
   },
   {
     "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/primary/primaryyear2026.csv",
     "file": "primary-2026.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
-    "retrieved": "2026-12-09",
-    "bytes": 8485626,
-    "sha256": "6dd8db502042bbb7a0ccaf33f20803c72d3615439c043c446e8dbf4090faa92f",
-    "rowsKept": 3117
+    "retrieved": "2026-12-23",
+    "bytes": 9269823,
+    "sha256": "4c8e087ae652d4e161deb80e60690c6b9d6b0b2b8ad3f281b3ea1c946f4e86d6",
+    "rowsKept": 3402
   },
   {
     "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2002.csv",
@@ -386,18 +386,18 @@
   {
     "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/2025.csv",
     "file": "secondary-2025.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
-    "retrieved": "2026-12-09",
-    "bytes": 26423335,
-    "sha256": "4069a63a72da83589fb37f165b7e86fa2e2231d005375905eb3da83dbfef7bc0",
+    "retrieved": "2026-12-23",
+    "bytes": 26423522,
+    "sha256": "6c67191026ca3aaadcf64b77714d4bb46078b98019f301cdeca64b21996be77e",
     "rowsKept": 2832
   },
   {
     "url": "https://www.jodidata.org/_resources/files/downloads/oil-data/annual-csv/secondary/secondaryyear2026.csv",
     "file": "secondary-2026.csv (not stored; selected rows are in jodi-selected-rows.csv.gz)",
-    "retrieved": "2026-12-09",
-    "bytes": 19328103,
-    "sha256": "95ae3db3b2f57f89b0d6fb249f4812aaef1d5a723449080c8d0025f62ce5709b",
-    "rowsKept": 2078
+    "retrieved": "2026-12-23",
+    "bytes": 21114400,
+    "sha256": "45e7f9950a2f8839f31306f9ef6d3e8498591391e97e037bd49b28c4cde5f0b1",
+    "rowsKept": 2268
   },
   {
     "url": "https://www.jodidata.org/terms-of-use.aspx",
@@ -409,9 +409,9 @@
   {
     "url": "https://www.jodidata.org/oil/database/data-downloads.aspx",
     "file": "jodi-oil-data-downloads.html",
-    "retrieved": "2026-12-09",
+    "retrieved": "2026-12-23",
     "bytes": 31972,
-    "sha256": "22f9652198d5c01f1bb0e0771587e05945805b3ae5bd860070d44d53560ebc3b"
+    "sha256": "e31e45f4851e3af47f4f7e0194f558766de8d9e11d8c28fc5bac3550f6f03646"
   },
   {
     "url": "https://www.jodidata.org/oil/support/user-guide.aspx",
