@@ -1,6 +1,6 @@
 # Provenance
 
-Retrieved 2026-12-09 by `scripts/fetch.mjs`. No key or login. Every request sends `User-Agent: datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`. The terms page was read before the bulk download (see Licence).
+Retrieved 2026-12-09 (2025 and 2026 files: 2026-12-23) by `scripts/fetch.mjs`. No key or login. Every request sends `User-Agent: datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`. The terms page was read before the bulk download (see Licence).
 
 ## What was fetched
 

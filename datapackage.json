@@ -330,8 +330,8 @@
             "type": "text",
             "staticData": [
               {
-                "date": "2026-08-01",
-                "v": 13965,
+                "date": "2026-10-01",
+                "v": 13761,
                 "label": "United States: 14 million"
               }
             ],
@@ -441,9 +441,9 @@
             "type": "text",
             "staticData": [
               {
-                "date": "2026-08-01",
-                "v": 50138,
-                "label": "Aug 2026: 50 million"
+                "date": "2026-09-01",
+                "v": 50610,
+                "label": "Sep 2026: 51 million"
               }
             ],
             "x": "date",
@@ -459,8 +459,8 @@
     },
     {
       "name": "demand-us-china-india",
-      "title": "China's oil demand nearly quadrupled in two decades, almost to US levels",
-      "description": "Monthly demand for oil products, thousand barrels a day. China's reported demand fell sharply in 2026; India's data ends in March 2026.",
+      "title": "China's oil demand more than tripled from 2004 to 2025, to four-fifths of the US level",
+      "description": "Monthly demand for oil products, thousand barrels a day. China's reported demand fell sharply in 2026, then partly recovered; India's data ends in March 2026.",
       "resourceName": "by-country-and-month",
       "specType": "plot",
       "spec": {
