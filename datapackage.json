@@ -81,7 +81,7 @@
           {
             "name": "crude_production_kbd",
             "type": "number",
-            "description": "Crude oil production, thousand barrels a day (JODI product CRUDEOIL, flow INDPROD, unit KBD). Crude oil as JODI defines it, separate from natural gas liquids (NGL) and other sources. Blank where the country did not report it.",
+            "description": "Crude oil production, thousand barrels a day (JODI product CRUDEOIL, flow INDPROD, unit KBD). Crude oil as JODI defines it, separate from natural gas liquids (NGL) and other sources. Blank where the country did not report it; a zero can also mean not reported (Gabon and Equatorial Guinea to 2008).",
             "constraints": {
               "minimum": 0
             }
@@ -97,7 +97,7 @@
           {
             "name": "products_demand_kbd",
             "type": "number",
-            "description": "Total oil products demand, thousand barrels a day (TOTPRODS, TOTDEMO, KBD): what a country's economy takes of petroleum products, as JODI defines demand (deliveries to the market, not always measured the same way across countries). Blank where not reported.",
+            "description": "Total oil products demand, thousand barrels a day (TOTPRODS, TOTDEMO, KBD): what a country's economy takes of petroleum products, as JODI defines demand (deliveries to the market, not always measured the same way across countries). Blank where not reported; a zero also means not reported (JODI publishes 0 for some months a country did not file).",
             "constraints": {
               "minimum": 0
             }
